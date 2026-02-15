@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_light">#FAF8F3</color>
+    <color name="sage_green">#D4E5D8</color>
+    <color name="muted_green">#6B9E80</color>
+    <color name="deep_olive">#2E3E37</color>
+    <color name="error_red">#D62828</color>
+    <color name="success_green">#52B788</color>
+    <color name="warning_orange">#F4A261</color>
+    <color name="info_blue">#2A9D8F</color>
+</resources>

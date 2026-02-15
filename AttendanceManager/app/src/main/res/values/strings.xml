@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance Manager</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="timetable">Timetable</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+    <string name="attendance_percent">Attendance</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="classes_completed">Classes completed</string>
+    <string name="target_attendance">Target: %s%%</string>

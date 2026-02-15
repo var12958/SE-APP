@@ -1,0 +1,41 @@
+# Gradle files
+.gradle
+.gradle/
+build/
+.DS_Store
+
+# IDE files
+.idea/
+.idea
+*.iml
+*.iws
+*.ipr
+local.properties
+
+# Android related
+*.apk
+*.ap_
+*.dex
+
+# Android NDK
+obj/
+
+# Android Studio captures folder
+captures/
+
+# KT Lint
+lint-results.xml
+lint-results-debug.html
+lint-baseline.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# External files folder
+external/
+
+# Misc
+out/
+dist/
+*.log
